@@ -73,29 +73,22 @@ export default function Header() {
           <p className="text-[48px] font-light">|</p>
           <div className="mt-1 flex flex-col font-bold">
             <p className="text-[18px] text-green text-center">Краснодар</p>
-            <Link
-              href="https://yandex.ru/maps/-/CHelqFNT"
-              className="text-md hover:text-green animate-simple"
-              target="_blank"
-            >
-              ул. Сормовская, 200
-            </Link>
-          </div>
-          <div className="mt-1 flex flex-col font-bold">
-            <Link
-              href="https://yandex.ru/maps/-/CHelqEZ4"
-              className="text-md hover:text-green animate-simple text-center"
-              target="_blank"
-            >
-              ул. Мачуги, 9
-            </Link>
-            <Link
-              href="https://yandex.ru/maps/-/CHelqJo3"
-              className="mt-[2px] text-md hover:text-green animate-simple text-center"
-              target="_blank"
-            >
-              ул. Ростовское ш., 5
-            </Link>
+            <div className="w-full flex justify-between items-center gap-4">
+              <Link
+                href="https://yandex.ru/maps/-/CHelqEZ4"
+                className="text-md hover:text-green animate-simple text-center"
+                target="_blank"
+              >
+                ул. Мачуги, 9
+              </Link>
+              <Link
+                href="https://yandex.ru/maps/-/CHelqJo3"
+                className="text-md hover:text-green animate-simple text-center"
+                target="_blank"
+              >
+                ул. Ростовское ш., 5
+              </Link>
+            </div>
           </div>
           <p className="text-[48px] font-light">|</p>
           <div className="mt-1 flex flex-col font-bold">
@@ -156,13 +149,6 @@ export default function Header() {
           <div className="flex flex-col text-sm font-bold">
             <p className="text-base text-green">Краснодар</p>
             <Link
-              href="https://yandex.ru/maps/-/CHelqFNT"
-              className="hover:text-green animate-simple"
-              target="_blank"
-            >
-              ул. Сормовская, 200
-            </Link>
-            <Link
               href="https://yandex.ru/maps/-/CHelqJo3"
               className="hover:text-green animate-simple"
               target="_blank"
@@ -182,13 +168,13 @@ export default function Header() {
           <div className="flex flex-col text-sm font-bold">
             <p className="text-base text-yeloy">Курганинск</p>
             <Link
-              href="https://yandex.ru/maps/-/CHelqFNT"
+              href="https://yandex.ru/maps/-/CHelq0Oe"
               className="hover:text-yeloy animate-simple"
               target="_blank"
             >
               ул. Шоссейная, 31
             </Link>
-            <p className="mt-8 text-base text-gray">Платнировская</p>
+            <p className="mt-3 text-base text-gray">Платнировская</p>
             <Link
               href="https://yandex.ru/maps/-/CLsV6S6~"
               className="hover:text-gray animate-simple"

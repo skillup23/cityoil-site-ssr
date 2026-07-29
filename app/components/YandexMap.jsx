@@ -23,8 +23,8 @@ const YandexMap = () => {
 
     function initMap() {
       const map = new window.ymaps.Map(mapRef.current, {
-        center: [45.04, 39.05], // Координаты центра карты
-        zoom: 11, // Масштаб карты
+        center: [45.04, 39.8], // Координаты центра карты
+        zoom: 8, // Масштаб карты
         controls: [], // Отключаем все элементы управления
       });
 
@@ -52,11 +52,11 @@ const YandexMap = () => {
           hintContent: 'Ситиойл',
           balloonContent: 'Ростовское шоссе, 5',
         },
-        {
-          coords: [45.037281, 39.104311],
-          hintContent: 'Ситиойл',
-          balloonContent: 'Сормовская, 200',
-        },
+        // {
+        //   coords: [45.037281, 39.104311],
+        //   hintContent: 'Ситиойл',
+        //   balloonContent: 'Сормовская, 200',
+        // },
         {
           coords: [45.013093, 39.065142],
           hintContent: 'Ситиойл',
@@ -88,7 +88,7 @@ const YandexMap = () => {
           },
           {
             iconColor: '#64dd17', // Изменяем цвет метки
-          }
+          },
         );
         map.geoObjects.add(placemark);
       });

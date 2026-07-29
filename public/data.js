@@ -49,11 +49,11 @@ const azsAdress = [
     title: 'Краснодар, ул. Мачуги, 9',
     url: 'https://yandex.ru/maps/-/CHelqEZ4',
   },
-  {
-    id: id++,
-    title: 'Краснодар, ул. Сормовская, 200',
-    url: 'https://yandex.ru/maps/-/CHelqFNT',
-  },
+  // {
+  //   id: id++,
+  //   title: 'Краснодар, ул. Сормовская, 200',
+  //   url: 'https://yandex.ru/maps/-/CHelqFNT',
+  // },
   // {
   //   id: id++,
   //   title: 'Краснодар, ул. Степана Разина, 57 (временно на реконструкции)',
@@ -282,7 +282,7 @@ const priceShosLocal = [
 const stellaCity = ['Краснодар', 'Курганинск'];
 const stellaAdrKrd = [
   'Ростовское ш., 5',
-  'Сормовская, 200',
+  // 'Сормовская, 200',
   'Мачуги, 9',
   // 'Степана Разина, 57',
 ];

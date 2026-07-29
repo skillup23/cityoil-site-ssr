@@ -52,8 +52,6 @@ export default function Stella({
   useEffect(() => {
     if (isAzs == 'Ростовское ш., 5') {
       setIsPrice(priceRost);
-    } else if (isAzs == 'Сормовская, 200') {
-      setIsPrice(priceSorm);
     } else if (isAzs == 'Мачуги, 9') {
       setIsPrice(priceMach);
     } else if (isAzs == 'Шоссейная, 31') {
@@ -62,6 +60,8 @@ export default function Stella({
     // } else if (isAzs == 'Степана Разина, 57') {
     //   setIsPrice(priceRazina);
     // }
+    //   } else if (isAzs == 'Сормовская, 200') {
+    // setIsPrice(priceSorm);
   }, [isAzs]);
 
   return (

@@ -129,27 +129,27 @@ export default function Home() {
           поставляем продукцию, соответствующую требованиям ГОСТ.
         </h6>
 
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6 md:gap-0">
+        <div className="flex flex-col md:flex-row items-center justify-center gap-6 md:gap-40">
           <Image
             src={partner1}
-            width={100}
+            width={120}
             height="auto"
             alt="фото АЗС"
-            className="max-w-52"
+            className="max-w-62"
           />
           <Image
             src={partner2}
-            width={100}
+            width={120}
             height="auto"
             alt="фото АЗС"
-            className="max-w-45.5"
+            className="max-w-55.5"
           />
           <Image
             src={partner3}
-            width={100}
+            width={120}
             height="auto"
             alt="фото АЗС"
-            className="max-w-40"
+            className="max-w-50"
           />
           {/* <Link href="https://anboil.ru" target="_blank">
             <Image
