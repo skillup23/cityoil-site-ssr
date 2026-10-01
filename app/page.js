@@ -204,7 +204,7 @@ export default function Home() {
             <h5 className="md:w-10/12 text-base text-center md:text-xl md:text-start font-bold">
               Скачайте мобильное приложение «АЗС&nbsp;СИТИОЙЛ», чтобы
               необходимая информация была под рукой. <br />
-              Узнавайте наличие топлива на&nbsp;АЗС&nbsp;через&nbsp;уведомления.
+              Узнавайте наличие топлива на&nbsp;АЗС через уведомления.
             </h5>
 
             <ul className="hidden md:flex my-10 gap-20">
@@ -271,9 +271,9 @@ export default function Home() {
               </Link>
             </div>
 
-            <h5 className="text-base md:text-base font-bold text-center md:text-start">
+            {/* <h5 className="text-base md:text-base font-bold text-center md:text-start">
               * Внимание! Списание и начисление бонусов временно недоступно.
-            </h5>
+            </h5> */}
           </div>
           <Image
             src={bonusApp}
