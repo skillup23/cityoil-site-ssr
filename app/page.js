@@ -20,6 +20,7 @@ import Prices from './components/Prices';
 import SectionMain from './components/SectionMain';
 import Subtitle from './components/Subtitle';
 import YandexMap from './components/YandexMap';
+import HeroSnow from './components/HeroSnow';
 
 export const dynamic = 'force-dynamic';
 
@@ -55,8 +56,10 @@ export default function Home() {
       </InfoBanner>
 
       {/* --------Первый экран--------- */}
-      <section className="py-15 w-full h-[70vh] md:min-h-[78vh] first-screen">
-        <div className="container text-white">
+      <section className="relative overflow-hidden py-15 w-full h-[70vh] md:min-h-[78vh] first-screen">
+        <HeroSnow />
+
+        <div className="container relative z-10 text-white">
           <h5 className="text-2xl md:text-4xl font-medium">
             БУДЬ
             <br />

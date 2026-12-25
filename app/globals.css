@@ -52,7 +52,8 @@
 }
 
 .first-screen {
-  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
     url(../public/main/fon-main.jpg) -12rem 0rem;
   background-size: cover;
   /* background-position: -14rem 0; */
@@ -60,7 +61,8 @@
 }
 
 .contact-screen {
-  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
     url(../public/main/fon-contact.jpg);
   background-size: 350%;
   background-position: -29rem -24rem;
@@ -71,10 +73,8 @@
 }
 
 .pattern_background {
-  background-image: linear-gradient(
-      rgba(255, 255, 255, 0.9),
-      rgba(255, 255, 255, 0.9)
-    ),
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)),
     url(../public/main/pattern.png);
   background-size: 60%;
 }
@@ -123,14 +123,16 @@
 
 @media (width >= 768px) {
   .first-screen {
-    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)) 0 -3rem,
+    background:
+      linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)) 0 -3rem,
       url(../public/main/fon-main.jpg) 0 -3rem;
     background-size: cover;
     /* background-position: 0 -3rem; */
   }
 
   .contact-screen {
-    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    background:
+      linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
       url(../public/main/fon-contact.jpg);
     background-size: cover;
     background-position: center bottom;
@@ -140,3 +142,65 @@
     background-size: 20%;
   }
 }
+
+/* === Новогодний декор === */
+@keyframes nyTwinkle {
+  0%,
+  100% {
+    opacity: 1;
+    filter: brightness(1.3);
+    transform: scale(1.08);
+  }
+  50% {
+    opacity: 0.15;
+    filter: brightness(0.7);
+    transform: scale(0.95);
+  }
+}
+
+.ny-twinkle-1 {
+  animation: nyTwinkle 1.1s ease-in-out infinite;
+}
+
+.ny-twinkle-2 {
+  animation: nyTwinkle 1.1s ease-in-out infinite 0.55s;
+}
+
+@keyframes nyFall {
+  0% {
+    transform: translateY(-10px) translateX(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.85;
+  }
+  50% {
+    transform: translateY(40vh) translateX(18px);
+  }
+  90% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(85vh) translateX(-12px);
+    opacity: 0;
+  }
+}
+
+.ny-snowflake {
+  animation-name: nyFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  filter: blur(0.5px);
+}
+
+/* Уважение к настройкам доступности ОС */
+/* @media (prefers-reduced-motion: reduce) {
+  .ny-twinkle-1,
+  .ny-twinkle-2,
+  .ny-snowflake {
+    animation: none;
+  }
+  .ny-snowflake {
+    display: none;
+  }
+} */

@@ -9,6 +9,7 @@ import { useState } from 'react';
 import BurgerButton from './BurgerButton';
 import MobileNav from './MobileNav';
 import SocialButtons from './SocialButtons';
+import NewYearGarland from './NewYearGarland';
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -30,7 +31,7 @@ export default function Header() {
   return (
     <header>
       <div className="hidden md:block">
-        <div className="bg-green drop-shadow-lg">
+        <div className="bg-green drop-shadow-lg relative z-20">
           <nav className="container py-5 flex items-center justify-between font-bold uppercase">
             {navLinks.map(({ id, url, title }) => {
               return (
@@ -46,8 +47,11 @@ export default function Header() {
           </nav>
         </div>
 
-        <div className="container pb-1 flex items-center justify-between">
-          <Link href="/">
+        {/* Гирлянда под зелёной полосой */}
+        <NewYearGarland />
+
+        <div className="container pt-3 pb-1 flex items-center justify-between">
+          <Link href="/" className="relative inline-block">
             <Image
               src={logo}
               width="auto"
@@ -55,6 +59,19 @@ export default function Header() {
               alt="Лого"
               className="w-[65px] cursor-pointer"
             />
+            {/* Новогодняя шапочка на логотип */}
+            <svg
+              viewBox="0 0 64 48"
+              className="absolute -top-2.5 -right-2 w-12 h-8 rotate-12 pointer-events-none drop-shadow-sm"
+              aria-hidden="true"
+            >
+              <path
+                d="M8 38 C14 14, 34 6, 52 16 C44 18, 42 26, 46 38 Z"
+                fill="#e53935"
+              />
+              <rect x="4" y="34" width="44" height="10" rx="5" fill="#ffffff" />
+              <circle cx="54" cy="18" r="6" fill="#ffffff" />
+            </svg>
           </Link>
           <div className="mt-1 flex flex-col font-bold">
             <Link
@@ -117,9 +134,9 @@ export default function Header() {
 
       {/*      Мобильный хеадер      */}
       <div className="block md:hidden">
-        <div className="bg-green drop-shadow-lg">
+        <div className="bg-green drop-shadow-lg relative z-20">
           <div className="container pt-[5px] pb-[5px] flex items-center justify-between">
-            <Link href="/">
+            <Link href="/" className="relative inline-block">
               <Image
                 src={logoBlack}
                 width="auto"
@@ -127,6 +144,25 @@ export default function Header() {
                 alt="Лого"
                 className="w-[48px] cursor-pointer"
               />
+              <svg
+                viewBox="0 0 64 48"
+                className="absolute -top-2.5 -right-1.5 w-9 h-7 rotate-12 pointer-events-none drop-shadow-sm"
+                aria-hidden="true"
+              >
+                <path
+                  d="M8 38 C14 14, 34 6, 52 16 C44 18, 42 26, 46 38 Z"
+                  fill="#e53935"
+                />
+                <rect
+                  x="4"
+                  y="34"
+                  width="44"
+                  height="10"
+                  rx="5"
+                  fill="#ffffff"
+                />
+                <circle cx="54" cy="18" r="6" fill="#ffffff" />
+              </svg>
             </Link>
             <Link
               href="tel:88612040444"
@@ -143,6 +179,9 @@ export default function Header() {
               <BurgerButton isOpen={isOpen}></BurgerButton>
             </div>
           </div>
+
+          {/* Гирлянда для мобильной версии */}
+          <NewYearGarland />
         </div>
 
         <div className="container pt-2 pb-3 flex justify-between">
